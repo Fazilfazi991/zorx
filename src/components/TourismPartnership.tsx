@@ -107,7 +107,7 @@ const TourismPartnership: React.FC = () => {
                         viewport={{ once: true }}
                         className="text-4xl md:text-5xl font-bold mb-6 text-white"
                     >
-                        Your Tourism Company: <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-green-400">A True Partnership</span>
+                        Air Tourism Company: <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-green-400">A True Partnership</span>
                     </motion.h2>
                     <motion.p
                         initial={{ opacity: 0, y: 20 }}
