@@ -1,8 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import {
-    Filter, Headset, ShoppingBag, TrendingUp,
-    ShieldCheck, Zap
+    Filter, Headset, ShoppingBag,
+    ShieldCheck
 } from 'lucide-react';
 
 const phases = [
